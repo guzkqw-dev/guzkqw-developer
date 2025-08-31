@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cartão de Contato - Gui</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #000;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .card {
+      background: #111;
+      color: #fff;
+      border: 2px solid #e60000;
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      width: 350px;
+      box-shadow: 0 0 15px rgba(230, 0, 0, 0.8);
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { box-shadow: 0 0 10px rgba(230, 0, 0, 0.6); }
+      to { box-shadow: 0 0 25px rgba(230, 0, 0, 1); }
+    }
+
+    h1 {
+      margin-bottom: 20px;
+      font-size: 24px;
+      color: #e60000;
+    }
+
+    .info {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+
+    a {
+      color: #e60000;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      color: #fff;
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Contato do Gui</h1>
+    <div class="info">Instagram: <a href="https://instagram.com/085_guihh" target="_blank">@085_guihh</a></div>
+    <div class="info">Instagram: <a href="https://instagram.com/guzkqw" target="_blank">@guzkqw</a></div>
+    <div class="info">TikTok: <a href="https://tiktok.com/@guzkqw" target="_blank">@guzkqw</a></div>
+    <div class="info">WhatsApp: <a href="https://wa.me/5585992465325" target="_blank">+55 85 9 9246-5325</a></div>
+    <div class="footer">Feito por Gui 🚀</div>
+  </div>
+</body>
+</html>
